@@ -1,1 +1,1 @@
-{"status":true,"updated_at_utc":"2026-12-14 12:00:09","server_time":1797249609,"odds":{}}
+{"status":true,"updated_at_utc":"2026-12-14 12:05:04","server_time":1797249904,"odds":{"1622878":{"home_team_id":2445,"away_team_id":3882,"updated":4,"status":"First Half","match_winner":{"home":"1.615","draw":"2.625","away":"8.5"},"next_goal":{"home":null,"none":null,"away":null}},"1622879":{"home_team_id":4241,"away_team_id":11132,"updated":4,"status":"First Half","match_winner":{"home":"1.8","draw":"2.4","away":"7"},"next_goal":{"home":null,"none":null,"away":null}}}}
