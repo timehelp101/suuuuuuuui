@@ -1,20 +1,22 @@
 {
     "status": true,
-    "server_time_utc": "2026-09-28 15:45:49",
+    "server_time_utc": "2026-12-20 15:54:14",
     "app_key": "000",
     "config": {
         "app_id": "000",
         "api_base_url": "https://khlmy.top/",
-        "api_backup_url": "https://b408a1.xmascountdown-official.workers.dev/",
-        "data_repo": "ayanjuwel/love_my_bou",
+        "api_backup_url": "https://socmyenjoy.com/",
+        "tv_link_url": "https://kftx7vn3q.com/abc/x2b07bcccb2.php,https://k7q2p.top/abc/x2b07bcccb2.php,https://dk96uf81.top/abc/x2b07bcccb2.php,https://hv5t8yqc.xyz/abc/x2b07bcccb2.php,https://k7edge.tumiamr.top/abc/x2b07bcccb2.php",
         "maintenance_mode": false,
         "maintenance_message": "App under maintenance. Please try again later.",
         "force_update": false,
-        "min_supported_version": 40,
-        "latestVersionName": "2.3.22",
+        "use_v2_keys": true,
+        "min_supported_version": 55,
+        "attest_challenge": "6CWw1B1TjOqBSNODkpfThiLSj3ZSkhf09w/FrFkkveQ=",
+        "latestVersionName": "2.3.37",
         "app_update_url": "https://khelfytv.com",
-        "apk_download_url": "https://github.com/ayaannm/messisui/releases/download/khel/2.3.22_code40_universal.apk",
-        "update_message": "A new version of KhelfyTV (2.3.22) is required. Please update to continue watching.",
+        "apk_download_url": "https://github.com/ayanjuwel/love_my_bou/releases/download/khel/2.3.37_code55_universal.apk",
+        "update_message": "This update makes every stream start faster and more reliably, and improves security. Please update to keep watching.",
         "player_mode": "external",
         "external_player_package": "com.pangeaplayer.app",
         "external_player_name": "Pangea Player",
@@ -32,9 +34,9 @@
         "splash_support_seconds": 10,
         "splash_support_interval_hours": 0,
         "splash_support_interval_unit": "hours",
-        "promo_gate_enabled": false,
-        "promo_gate_image": "https://raw.githubusercontent.com/mhdmijanmd/of/refs/heads/main/abn-banner.png",
-        "promo_gate_action": "https://play.google.com/store/apps/details?id=com.allbanglanewspaper.abnapp",
+        "promo_gate_enabled": true,
+        "promo_gate_image": "https://raw.githubusercontent.com/ayanjuwel/love_my_bou/main/newspapersland-promo.webp",
+        "promo_gate_action": "https://play.google.com/store/apps/details?id=com.newspapersland.app&referrer=utm_source%3Dkhelfy%26utm_medium%3Dcrosspromo",
         "promo_gate_interval_hours": 24,
         "promo_gate_close_on_tap": true,
         "signin_nudge_enabled": true,
@@ -46,14 +48,14 @@
         "notice_enabled": true,
         "notice_text": "Never miss a match! Get live updates, match alerts, and exclusive sports content on our Telegram channel.\r\n\r\nTelegram Link: https://t.me/khelfytv",
         "ticker_enabled": false,
-        "ticker_text": "\ud83d\udc4b Welcome to our app! Watch live matches and stay connected with every moment.",
+        "ticker_text": "👋 Welcome to our app! Watch live matches and stay connected with every moment.",
         "telegram_url": "https://t.me/khelfytv",
         "live_cricket_url": "https://www.cricbuzz.com/",
         "live_football_url": "https://www.fotmob.com/",
         "blocked_countries": "",
         "blocked_redirect_url": "",
         "blocked_title": "Not available in your region",
-        "blocked_message": "This app is not available in your country. Try our other app instead \u2014 it works everywhere.",
+        "blocked_message": "This app is not available in your country. Try our other app instead — it works everywhere.",
         "blocked_button_text": "Download App",
         "blocked_packages": "com.guoshi.httpcanary,\r\ncom.guoshi.httpcanary.premium,\r\ncom.httpcanary.pro,\r\ncom.reqable.android,\r\napp.greyshirts.sslcapture,\r\ncom.minhui.networkcapture,\r\ncom.emanuelef.remote_capture,\r\ntech.httptoolkit.android.v1,\r\ncom.evbadroid.wicapdemo,\r\nco.ec.cns.netpatch,\r\ncom.gorillasoftware.everyproxy,\r\nlv.n3o.shark,\r\norg.wireshark,\r\nnet.portswigger.burp,\r\ncom.telerik.fiddler,\r\ncom.xk72.charles,\r\nde.robv.android.xposed.installer,\r\norg.lsposed.manager,\r\ncom.saurik.substrate,\r\ncom.topjohnwu.magisk,\r\ncom.koushikdutta.superuser,\r\neu.chainfire.supersu,\r\ncom.noshufou.android.su,\r\ncom.yellowes.su,\r\ncom.kingroot.kinguser,\r\ncom.kingo.root,\r\ncom.zachspong.temprootremovejb,\r\ncom.ramdroid.appquarantine,\r\ncom.devadvance.rootcloak,\r\ncom.devadvance.rootcloakplus,\r\ncom.dimonvideo.luckypatcher,\r\nru.maximoff.apktool,\r\nbin.mt.plus,\r\ncatch_.me_.if_.you_.can_,\r\norg.meowcat.edxposed.manager,\r\nio.github.vvb2060.magisk,\r\norg.lsposed.lspd,\r\nre.frida.server,\r\ncom.frida.server,\r\ncom.cih.game_cih,\r\ncom.chelpus.lackypatch,\r\ncom.android.vending.billing.InAppBillingService.COIN,\r\ncom.parallel.space,\r\ncom.lbe.parallel.intl,\r\ncom.applisto.appcloner,\r\ncom.applisto.appcloner.premium,\r\ncom.cloneapp.parallelspace.dualspace,\r\ncom.excelliance.multiaccounts,\r\ncom.ludashi.dualspace,\r\ncom.qihoo.magic,\r\ncom.fuzhu8.inspector,\r\ncom.fuzhu8.inspector.plugin,\r\ncom.sk.spatch,\r\nio.mrarm.irc,\r\ncom.termux,\r\njackpal.androidterm,\r\ncom.a0soft.gphone.aDataOnOff,\r\ncom.speedsoftware.rootexplorer,\r\ncom.keramidas.TitaniumBackup,\r\ncom.strongoctopus.android,\r\ncom.zimperium.zanti,\r\ncom.offsec.nethunter,\r\norg.proxydroid,\r\ncom.guoshi.httpcanary.plugin",
         "contact_email": "contact@techinterval.com",
@@ -63,9 +65,9 @@
         "country_api_url": "https://khlmy.top/api/geo.php",
         "country_api_field": "",
         "notice_dialog_enabled": false,
-        "notice_dialog_title": "Notice",
-        "notice_dialog_text": "Stay updated! Join our Telegram channel for the latest news and exclusive content.",
-        "notice_dialog_interval_hours": 0,
+        "notice_dialog_title": "📢 গুরুত্বপূর্ণ নোটিশ",
+        "notice_dialog_text": "খেলা লোড হচ্ছে না বা ভিডিও প্লে হচ্ছে না? অনুগ্রহ করে অ্যাপের ক্যাশ (cache) পরিষ্কার করুন:\n\n1️⃣ অ্যাপের আইকনে চেপে ধরে রাখুন (press & hold)\n2️⃣ App info (ⓘ) তে ট্যাপ করুন\n3️⃣ Storage → Clear Cache এবং Clear Data\n4️⃣ অ্যাপটি আবার চালু করুন ✅\n\nএরপর সব খেলা ঠিকভাবে চলবে। অসুবিধার জন্য দুঃখিত 🙏",
+        "notice_dialog_interval_hours": 12,
         "notice_dialog_interval_unit": "hours",
         "migration_enabled": false,
         "migration_max_version": 0,
@@ -87,7 +89,7 @@
         "event_countdown_dismissible": true,
         "event_icon": "https://cdn-icons-png.flaticon.com/128/3112/3112946.png",
         "event_title": "2026 FIFA World Cup",
-        "event_subtitle": "Group Stage \u00b7 48 Teams \u00b7 USA \u2022 Canada \u2022 Mexico",
+        "event_subtitle": "Group Stage · 48 Teams · USA • Canada • Mexico",
         "event_schedule_tournament": "FIFA World Cup",
         "event_target_timestamp": 1781204400,
         "event_ticker_mode": "groups",
@@ -172,7 +174,7 @@
                         "flag": "https://flagcdn.com/w40/au.png"
                     },
                     {
-                        "name": "T\u00fcrkiye",
+                        "name": "Türkiye",
                         "flag": "https://flagcdn.com/w40/tr.png"
                     }
                 ]
@@ -185,7 +187,7 @@
                         "flag": "https://flagcdn.com/w40/de.png"
                     },
                     {
-                        "name": "Cura\u00e7ao",
+                        "name": "Curaçao",
                         "flag": "https://flagcdn.com/w40/cw.png"
                     },
                     {
@@ -345,6 +347,13 @@
                     }
                 ]
             }
-        ]
+        ],
+        "push_scores_enabled": true,
+        "push_detail_enabled": true,
+        "push_backstop_seconds": 90,
+        "push_stale_seconds": 50,
+        "tamper_enforce": false,
+        "resolve_stream_urls": "https://k7q2p.top/abc/resolve_stream.php,https://k7edge.tumiamr.top/abc/resolve_stream.php,https://dk96uf81.top/abc/resolve_stream.php,https://hv5t8yqc.xyz/abc/resolve_stream.php",
+        "data_repo": "ayanjuwel/love_my_bou"
     }
 }
