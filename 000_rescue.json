@@ -1,0 +1,14 @@
+{
+    "status": true,
+    "server_time_utc": "2026-12-20 17:45:23",
+    "app_key": "000",
+    "config": {
+        "app_id": "000",
+        "min_supported_version": 55,
+        "force_update": false,
+        "latestVersionName": "2.3.37",
+        "apk_download_url": "https://github.com/ayaannm/messisui/releases/download/khel/2.3.37_code55_universal.apk",
+        "app_update_url": "https://khelfytv.com",
+        "update_message": "This update makes every stream start faster and more reliably, and improves security. Please update to keep watching."
+    }
+}

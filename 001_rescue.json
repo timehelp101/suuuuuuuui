@@ -1,0 +1,14 @@
+{
+    "status": true,
+    "server_time_utc": "2026-12-20 17:45:29",
+    "app_key": "001",
+    "config": {
+        "app_id": "001",
+        "min_supported_version": 97,
+        "force_update": false,
+        "latestVersionName": "6.4.13",
+        "apk_download_url": "https://github.com/ayaannm/messisui/releases/download/ktv/app-release-v6.4.13.apk",
+        "app_update_url": "https://kriratv.com/download/",
+        "update_message": "This update makes every stream start faster and more reliably, and improves security. Please update to keep watching."
+    }
+}
